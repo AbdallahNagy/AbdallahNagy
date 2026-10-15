@@ -1,0 +1,9 @@
+{
+  "name": "personal-website",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist/portfolio/browser",
+    // Unknown URLs load the app shell; the router sends them home.
+    "not_found_handling": "single-page-application"
+  }
+}
